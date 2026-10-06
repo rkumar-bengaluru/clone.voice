@@ -127,5 +127,6 @@ def main():
     print(f"DONE: train={len(train)} val={len(val_names)} test={len(test_names)}")
     print(f"Piper train file: {DATASET / 'metadata.csv'}")
 
+## python .\src\split.py --user rupak --mode small
 if __name__ == "__main__":
     main()

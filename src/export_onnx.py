@@ -5,7 +5,7 @@ import subprocess
 import shutil
 from datetime import datetime
 
-USER_NAME = "nitesh"
+USER_NAME = "rupak"
 
 ROOT = Path("/content/piper1-gpl")
 DRIVE = Path("/content/drive/MyDrive/piper")
@@ -67,7 +67,7 @@ else:
 
     # Test it
     from IPython.display import Audio, display
-    test_text = "Hello this is my dry run voice test"
+    test_text = "Hi There I am Avanta PMO Agent, how can i help you today, you can ask me about the avanta projects and i am more than happy to help you with that?"
     test_wav = "/content/test_dry.wav"
     script = """
 import sys, wave, numpy as np

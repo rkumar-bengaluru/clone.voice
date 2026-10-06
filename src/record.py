@@ -138,5 +138,7 @@ def main():
                 if choice == "q": sys.exit(0)
                 break
 
+## record windows 
+## python .\src\record.py --mode small --gain 8.0
 if __name__ == "__main__":
     main()
