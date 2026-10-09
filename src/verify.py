@@ -88,5 +88,7 @@ def main():
     print(f"\nFlagged {len(flagged)} of {len(rows)} recordings (CER > {args.threshold})")
     print(f"Review: {flagged_path}")
 
+##
+# python .\src\verify.py --user rupak --mode full
 if __name__ == "__main__":
     main()
